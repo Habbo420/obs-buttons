@@ -37,8 +37,9 @@ the same device.
 
 ### 3. Install the plugin
 
-1. Get `OBS-Buttons.zip` onto the Deck, for example into **Downloads**. Build it
-   with the steps under [Building](#building). Do not unzip it.
+1. On the Deck, download `OBS-Buttons.zip` from the
+   [Releases page](https://github.com/Habbo420/obs-buttons/releases) into
+   **Downloads**. Do not unzip it.
 2. In Game Mode, press **⋯**, open the Decky tab (plug icon) and then its
    settings (gear icon).
 3. Under **General**, turn on **Developer mode**.
