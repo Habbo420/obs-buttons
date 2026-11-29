@@ -1,0 +1,13 @@
+{
+  "name": "OBS Buttons",
+  "author": "habbo",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": [
+      "obs"
+    ],
+    "description": "Start and stop OBS recording and streaming.",
+    "image": ""
+  }
+}
