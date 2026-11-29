@@ -10,9 +10,6 @@ launch your game first and press record when you are ready.
 - Start and stop streaming
 - Status and timer for each
 
-> **Status:** early version (0.0.1). Tested against a stand-in for OBS, not yet
-> with real OBS on a Steam Deck.
-
 ## Setup
 
 ### 1. Install Decky Loader
