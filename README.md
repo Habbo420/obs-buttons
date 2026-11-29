@@ -1,5 +1,7 @@
 # OBS Buttons
 
+**[⬇ Download OBS-Buttons.zip (0.0.1)](https://github.com/Habbo420/obs-buttons/releases/download/v0.0.1/OBS-Buttons.zip)**
+
 A [Decky Loader](https://decky.xyz/) plugin for the Steam Deck. It lets you start
 and stop OBS recording and streaming from the **⋯** menu in Game Mode, so you can
 launch your game first and press record when you are ready.
